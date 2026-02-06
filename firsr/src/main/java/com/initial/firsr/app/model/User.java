@@ -1,4 +1,4 @@
-package com.initial.firsr.app;
+package com.initial.firsr.app.model;
 
 // POJO Class -> Plain Old Java Objects -> class that does not extend any other class or interface
 public class User {

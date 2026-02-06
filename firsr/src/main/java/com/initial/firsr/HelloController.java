@@ -1,6 +1,6 @@
 package com.initial.firsr;
 
-import com.initial.firsr.app.User;
+import com.initial.firsr.app.model.User;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestMethod;
